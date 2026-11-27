@@ -1,4 +1,4 @@
-const card = document.querySelector('.visual-card');
+ const card = document.querySelector('.visual-card');
 const tag = document.querySelector('.floating-tag');
 
 if (card) {
@@ -19,3 +19,4 @@ if (card) {
 window.addEventListener('load', () => {
   document.body.classList.add('ready');
 });
+  

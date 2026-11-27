@@ -69,7 +69,7 @@ $(document).ready(function () {
   const subject = `Portfolio Contact from ${name}`;
 
   const body = `Name: ${name}
-Email: ${email}
+Email: ${email}         
 Phone: ${phone}
 
 Message:
